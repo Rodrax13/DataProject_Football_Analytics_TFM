@@ -15,18 +15,19 @@ Resumen:
 #
 ## 📁 Estructura del repositorio
 
-Proyecto_Final
-├── data/
-│   ├── raw/
+```text
+📁 Proyecto_Final/
+├── 📁 data/
+│   ├── 📁 raw/               # Datasets originales sin procesar
 │   │   ├── appearances.csv
-│   │   ├── games.xlsx
+│   │   ├── games.csv
 │   │   ├── leagues.csv
 │   │   ├── players.csv
-│   │   ├── results.xlsx
+│   │   ├── results.csv
 │   │   ├── shots.csv
 │   │   ├── teams.csv
 │   │   └── teamstats.csv
-│   └── processed/
+│   └── 📁 processed/         # Datasets limpios listos para SQL
 │       ├── appearances_clean.csv
 │       ├── games_clean.csv
 │       ├── leagues_clean.csv
@@ -35,14 +36,12 @@ Proyecto_Final
 │       ├── shots_clean.csv
 │       ├── teams_clean.csv
 │       └── teamstats_clean.csv
-│
-├── notebooks/
-│   ├── DataProject Proyecto Final.ipynb
-│   └── Script de Creación.sql
-│   └── Backup_Proyecto_Final.sql
-│   └── Proyecto_Final.pbix
-│
-└── README.md
+├── 📁 notebooks/             # Scripts de limpieza (Python/Pandas)
+    └── DataProject Proyecto Final.ipynb
+    └──📜 Script de Creación.sql # Script para crear el modelo relacional
+    └──🗄️ Backup_Proyecto_Final.sql # Backup de la BBDD en PostgreSQL
+    └──📊 Proyecto_Final.pbix    # Dashboard interactivo con el modelo semántico
+    └──📖 README.md              # Documentación del proyecto
 
 
 ---
