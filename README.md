@@ -42,7 +42,7 @@ Resumen:
     └──🗄️ Backup_Proyecto_Final.sql # Backup de la BBDD en PostgreSQL
     └──📊 Proyecto_Final.pbix    # Dashboard interactivo con el modelo semántico
     └──📖 README.md              # Documentación del proyecto
-
+```
 
 ---
 
